@@ -4,9 +4,17 @@ Exposes endpoints for dataset ingestion, deterministic hygiene, statistical prof
 """
 
 from __future__ import annotations
+import sys
 import io
 import time
+from pathlib import Path
 from typing import Optional
+
+# Ensure project root is on sys.path
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
 from fastapi import FastAPI, UploadFile, File, Form, HTTPException, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import Response, RedirectResponse
