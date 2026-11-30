@@ -19,6 +19,8 @@ google-genai>=2.25.0
 # Interactive Dashboard & Visualization
 streamlit>=1.38.0
 plotly>=5.24.0
+sweetviz>=2.3.0
+dtale>=3.20.0
 
 # Testing & Quality
 pytest>=8.3.0
